@@ -1,0 +1,28 @@
+/* Estilo general */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero */
+header {
+  background-image: url('img/fondo-pokemon.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Tarjetas */
+.card {
+  transition: transform 0.3s ease-in-out;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #ff3d00;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #d63300;
+}
